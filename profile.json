@@ -2,7 +2,7 @@
   "version": 1,
   "login": "crxwov",
   "seed": "#676473",
-  "seedFromAvatar": true,
+  "seedFromAvatar": false,
   "scheme": "tonalSpot",
   "motion": true,
   "iconFill": true,
@@ -22,47 +22,47 @@
     "about"
   ],
   "hero": {
-    "greeting": "hi^^",
-    "name": "",
+    "greeting": "hi , im",
+    "name": "crxwov!",
     "subtitle": "deytt.space",
-    "typing": true,
+    "typing": false,
     "avatarShape": "cookie12",
     "chips": []
   },
   "about": {
-    "title": "обо мне",
+    "title": "About me",
     "items": [
       {
         "icon": "person",
-        "label": "разработчик и дизайнер"
+        "label": "Developer and designer"
       },
       {
         "icon": "code",
-        "label": "делаю vpn - deytt."
+        "label": "Mostly frontend"
       },
       {
-        "icon": "favorite",
-        "label": "люблю низкоуровневые языки"
+        "icon": "palette",
+        "label": "Into Material Design"
       }
     ]
   },
   "stack": {
-    "title": "стек технологий:",
+    "title": "stack",
     "groups": [
       {
-        "title": "main",
+        "title": "Main",
         "items": [
           {
             "icon": "brand:python",
-            "label": "py"
+            "label": "python"
           },
           {
             "icon": "brand:cplusplus",
             "label": "c++"
           },
           {
-            "icon": "brand:html5",
-            "label": "html"
+            "icon": "brand:c",
+            "label": "c#"
           },
           {
             "icon": "brand:css",
@@ -71,15 +71,11 @@
           {
             "icon": "brand:javascript",
             "label": "js"
-          },
-          {
-            "icon": "brand:github",
-            "label": "gh"
           }
         ]
       },
       {
-        "title": "tools",
+        "title": "Tools",
         "items": [
           {
             "icon": "brand:git",
@@ -87,11 +83,7 @@
           },
           {
             "icon": "brand:archlinux",
-            "label": "arch <3"
-          },
-          {
-            "icon": "brand:openjdk",
-            "label": "openjdk"
+            "label": "arch"
           }
         ]
       }
@@ -101,58 +93,61 @@
     "source": "manual",
     "repos": [
       "deytt.connect",
+      "l3ap",
       "notka-app"
     ],
     "overrides": {
       "deytt.connect": {
-        "icon": "language",
-        "shape": "gem"
+        "icon": "vpn_key"
       },
       "notka-app": {
-        "icon": "headphones",
-        "shape": "flower"
+        "icon": "music_note"
       }
     },
-    "empty": "Описания пока нет.",
+    "empty": "No description yet.",
     "fork": "Fork"
   },
   "stats": {
-    "title": "активность на github",
-    "stars": "звёзд получено",
-    "contributions": "вкладов за год",
-    "repos": "публичных репо",
-    "followers": "подписчиков",
-    "calendar": "последние 21 день",
-    "weekdays": "ВПВСЧПС",
-    "languages": "языки в моих репозиториях:",
+    "title": "activity",
+    "stars": "stars",
+    "contributions": "contributions",
+    "repos": "public repos",
+    "followers": "followers",
+    "calendar": "last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "languages across my repos",
     "showLanguages": true
   },
   "streak": {
-    "title": "cерия",
-    "current": "текущая серия",
-    "longest": "рекорд за год",
-    "days": "дн."
+    "title": "streak",
+    "current": "current streak",
+    "longest": "longest this year",
+    "days": "days"
   },
   "socials": {
     "items": [
       {
-        "icon": "brand:github",
-        "url": "https://github.com/crxwov/deytt.connect"
+        "icon": "brand:telegram",
+        "url": "https://t.me/"
       },
       {
-        "icon": "brand:telegram",
-        "url": "https://t.me/deytt_u"
+        "icon": "brand:discord",
+        "url": "https://discord.com/"
+      },
+      {
+        "icon": "brand:x",
+        "url": "https://x.com/"
       }
     ],
-    "variant": "icon",
+    "variant": "chip",
     "fill": "tonal",
     "card": true
   },
   "buttons": {
     "items": [
       {
-        "icon": "language",
-        "label": "мой сайт",
+        "icon": "web_traffic",
+        "label": "my site",
         "url": "https://deytt.space",
         "style": "filled"
       },
@@ -168,7 +163,6 @@
         "url": "https://t.me/deyttbot",
         "style": "filled"
       }
-    ],
-    "card": false
+    ]
   }
 }
