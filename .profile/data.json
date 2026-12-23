@@ -1,8 +1,8 @@
 {
- "key": "2f13628e",
+ "key": "90df6fc8",
  "stars": 3,
- "contributions": 2544,
- "repos": 7,
+ "contributions": 2546,
+ "repos": 8,
  "followers": 1,
  "languages": [
   [
@@ -14,12 +14,16 @@
    1777779
   ],
   [
-   "HTML",
-   532268
+   "TypeScript",
+   975975
   ],
   [
    "JavaScript",
-   464418
+   539641
+  ],
+  [
+   "HTML",
+   533239
   ],
   [
    "Python",
@@ -28,10 +32,6 @@
   [
    "C++",
    128827
-  ],
-  [
-   "Java",
-   126573
   ]
  ],
  "days": [
@@ -126,7 +126,7 @@
     "today": false
    },
    {
-    "c": 4,
+    "c": 6,
     "day": 23,
     "today": true
    },
@@ -217,6 +217,15 @@
     "tuic",
     "tuic-v5"
    ]
+  },
+  {
+   "name": "andromeda",
+   "url": "https://github.com/crxwov/andromeda",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
   },
   {
    "name": "my-niri-dotfiles",
