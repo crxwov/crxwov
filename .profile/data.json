@@ -1,8 +1,8 @@
 {
- "key": "212a00e4",
- "stars": 3,
- "contributions": 2553,
- "repos": 8,
+ "key": "62e5968e",
+ "stars": 4,
+ "contributions": 2569,
+ "repos": 9,
  "followers": 1,
  "languages": [
   [
@@ -30,8 +30,8 @@
    315690
   ],
   [
-   "C++",
-   128827
+   "Rust",
+   262978
   ]
  ],
  "days": [
@@ -126,7 +126,7 @@
     "today": false
    },
    {
-    "c": 13,
+    "c": 29,
     "day": 23,
     "today": true
    },
@@ -161,6 +161,15 @@
    ]
   },
   {
+   "name": "aire",
+   "url": "https://github.com/crxwov/aire",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Rust",
+   "topics": []
+  },
+  {
    "name": "notka-app",
    "url": "https://github.com/crxwov/notka-app",
    "text": "Нотка — музыкальный плеер для Android и Windows. Любимые треки и плейлисты с входом через Telegram.",
@@ -180,6 +189,15 @@
   }
  ],
  "all": [
+  {
+   "name": "aire",
+   "url": "https://github.com/crxwov/aire",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Rust",
+   "topics": []
+  },
   {
    "name": "l3ap",
    "url": "https://github.com/crxwov/l3ap",
