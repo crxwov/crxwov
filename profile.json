@@ -7,23 +7,24 @@
   "motion": true,
   "iconFill": true,
   "order": [
-    "hero",
-    "projects",
-    "about",
     "stack",
+    "projects",
     "stats",
     "streak",
     "wave",
     "buttons",
+    "hero",
+    "about",
     "socials"
   ],
   "hidden": [
     "socials",
-    "about"
+    "about",
+    "hero"
   ],
   "hero": {
-    "greeting": "hi , im",
-    "name": "crxwov!",
+    "greeting": "hi!",
+    "name": "",
     "subtitle": "deytt.space",
     "typing": false,
     "avatarShape": "cookie12",
@@ -47,35 +48,39 @@
     ]
   },
   "stack": {
-    "title": "stack",
+    "title": "stack >.<",
     "groups": [
       {
-        "title": "Main",
+        "title": "main",
         "items": [
           {
-            "icon": "brand:python",
-            "label": "python"
+            "icon": "brand:rust",
+            "label": "rust"
           },
           {
             "icon": "brand:cplusplus",
             "label": "c++"
           },
           {
-            "icon": "brand:c",
-            "label": "c#"
+            "icon": "brand:kotlin",
+            "label": "kotlin"
           },
           {
-            "icon": "brand:css",
-            "label": "css"
+            "icon": "brand:typescript",
+            "label": "ts"
           },
           {
             "icon": "brand:javascript",
             "label": "js"
+          },
+          {
+            "icon": "brand:python",
+            "label": "python"
           }
         ]
       },
       {
-        "title": "Tools",
+        "title": "tools",
         "items": [
           {
             "icon": "brand:git",
@@ -84,34 +89,27 @@
           {
             "icon": "brand:archlinux",
             "label": "arch"
+          },
+          {
+            "icon": "brand:telegram",
+            "label": "tg"
           }
         ]
       }
     ]
   },
   "projects": {
-    "source": "manual",
-    "repos": [
-      "deytt.connect",
-      "l3ap",
-      "notka-app"
-    ],
-    "overrides": {
-      "deytt.connect": {
-        "icon": "vpn_key"
-      },
-      "notka-app": {
-        "icon": "music_note"
-      }
-    },
-    "empty": "No description yet.",
-    "fork": "Fork"
+    "source": "pinned",
+    "repos": [],
+    "overrides": {},
+    "empty": "",
+    "fork": ""
   },
   "stats": {
     "title": "activity",
     "stars": "stars",
     "contributions": "contributions",
-    "repos": "public repos",
+    "repos": "public repo",
     "followers": "followers",
     "calendar": "last 21 days",
     "weekdays": "SMTWTFS",
@@ -120,7 +118,7 @@
   },
   "streak": {
     "title": "streak",
-    "current": "current streak",
+    "current": "streak",
     "longest": "longest this year",
     "days": "days"
   },
@@ -146,21 +144,21 @@
   "buttons": {
     "items": [
       {
-        "icon": "web_traffic",
-        "label": "my site",
-        "url": "https://deytt.space",
+        "icon": "language",
+        "label": "site",
+        "url": "https://deytt.space/",
         "style": "filled"
-      },
-      {
-        "icon": "brand:telegram",
-        "label": "deytt./update",
-        "url": "https://t.me/deytt_u",
-        "style": "tonal"
       },
       {
         "icon": "brand:telegram",
         "label": "deytt./beta",
         "url": "https://t.me/deyttbot",
+        "style": "tonal"
+      },
+      {
+        "icon": "brand:telegram",
+        "label": "deytt./update",
+        "url": "https://t.me/deytt_u",
         "style": "filled"
       }
     ]
