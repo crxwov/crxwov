@@ -1,7 +1,7 @@
 {
- "key": "cd22afb8",
+ "key": "f838458a",
  "stars": 4,
- "contributions": 2577,
+ "contributions": 2586,
  "repos": 9,
  "followers": 1,
  "languages": [
@@ -131,7 +131,7 @@
     "today": false
    },
    {
-    "c": 8,
+    "c": 17,
     "day": 24,
     "today": true
    },
@@ -167,11 +167,22 @@
   {
    "name": "aire",
    "url": "https://github.com/crxwov/aire",
-   "text": "",
+   "text": "aire. — real-time studio microphone processor in Rust. local-first, zero telemetry.",
    "fork": false,
    "stars": 1,
    "language": "Rust",
-   "topics": []
+   "topics": [
+    "audio",
+    "dsp",
+    "egui",
+    "equalizer",
+    "microphone",
+    "open-source",
+    "real-time-audio",
+    "rust",
+    "voice-processing",
+    "wasapi"
+   ]
   },
   {
    "name": "notka-app",
@@ -196,11 +207,22 @@
   {
    "name": "aire",
    "url": "https://github.com/crxwov/aire",
-   "text": "",
+   "text": "aire. — real-time studio microphone processor in Rust. local-first, zero telemetry.",
    "fork": false,
    "stars": 1,
    "language": "Rust",
-   "topics": []
+   "topics": [
+    "audio",
+    "dsp",
+    "egui",
+    "equalizer",
+    "microphone",
+    "open-source",
+    "real-time-audio",
+    "rust",
+    "voice-processing",
+    "wasapi"
+   ]
   },
   {
    "name": "l3ap",
