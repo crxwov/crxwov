@@ -1,7 +1,7 @@
 {
- "key": "4a4164de",
- "stars": 4,
- "contributions": 2595,
+ "key": "c739279f",
+ "stars": 5,
+ "contributions": 2715,
  "repos": 10,
  "followers": 1,
  "languages": [
@@ -15,23 +15,23 @@
   ],
   [
    "JavaScript",
-   1859935
+   1860124
   ],
   [
    "Kotlin",
    1789552
   ],
   [
+   "TypeScript",
+   1041685
+  ],
+  [
    "HTML",
-   1041354
+   1041175
   ],
   [
    "CSS",
-   988167
-  ],
-  [
-   "TypeScript",
-   975975
+   1019435
   ]
  ],
  "days": [
@@ -136,7 +136,7 @@
     "today": false
    },
    {
-    "c": 9,
+    "c": 12,
     "day": 25,
     "today": true
    },
@@ -173,7 +173,7 @@
    "url": "https://github.com/crxwov/deytt.core",
    "text": "",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": "Python",
    "topics": []
   },
@@ -227,6 +227,15 @@
  ],
  "all": [
   {
+   "name": "deytt.core",
+   "url": "https://github.com/crxwov/deytt.core",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
    "name": "aire",
    "url": "https://github.com/crxwov/aire",
    "text": "aire. — real-time studio microphone processor in Rust. local-first, zero telemetry.",
@@ -283,15 +292,6 @@
     "tuic",
     "tuic-v5"
    ]
-  },
-  {
-   "name": "deytt.core",
-   "url": "https://github.com/crxwov/deytt.core",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "Python",
-   "topics": []
   },
   {
    "name": "andromeda",
