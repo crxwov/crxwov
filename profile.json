@@ -1,34 +1,45 @@
 {
   "version": 1,
   "login": "crxwov",
-  "seed": "#676473",
+  "seed": "#C9A800",
   "seedFromAvatar": false,
-  "scheme": "tonalSpot",
+  "scheme": "monochrome",
   "motion": true,
   "iconFill": true,
   "order": [
-    "stack",
     "projects",
+    "stack",
     "stats",
-    "streak",
     "wave",
     "buttons",
+    "streak",
     "hero",
-    "about",
-    "socials"
+    "socials",
+    "about"
   ],
   "hidden": [
-    "socials",
+    "hero",
     "about",
-    "hero"
+    "socials",
+    "streak",
+    "stack"
   ],
   "hero": {
-    "greeting": "hi!",
+    "greeting": "hi",
     "name": "",
     "subtitle": "deytt.space",
     "typing": false,
     "avatarShape": "cookie12",
-    "chips": []
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Earth"
+      },
+      {
+        "icon": "code",
+        "label": "TypeScript · Python"
+      }
+    ]
   },
   "about": {
     "title": "About me",
@@ -48,89 +59,80 @@
     ]
   },
   "stack": {
-    "title": "stack >.<",
+    "title": "stack",
     "groups": [
       {
-        "title": "main",
+        "title": "Main",
         "items": [
           {
-            "icon": "brand:rust",
-            "label": "rust"
-          },
-          {
-            "icon": "brand:cplusplus",
-            "label": "c++"
-          },
-          {
-            "icon": "brand:kotlin",
-            "label": "kotlin"
-          },
-          {
-            "icon": "brand:typescript",
-            "label": "ts"
-          },
-          {
-            "icon": "brand:javascript",
-            "label": "js"
+            "icon": "brand:react",
+            "label": "React"
           },
           {
             "icon": "brand:python",
-            "label": "python"
+            "label": "Python"
           }
         ]
       },
       {
-        "title": "tools",
+        "title": "Tools",
         "items": [
           {
             "icon": "brand:git",
-            "label": "git"
+            "label": "Git"
           },
           {
-            "icon": "brand:archlinux",
-            "label": "arch"
+            "icon": "brand:figma",
+            "label": "Figma"
           },
           {
-            "icon": "brand:telegram",
-            "label": "tg"
+            "icon": "brand:githubactions",
+            "label": "GitHub Actions"
           }
         ]
       }
     ]
   },
   "projects": {
-    "source": "pinned",
-    "repos": [],
+    "source": "manual",
+    "repos": [
+      "deytt.connect",
+      "deytt.core",
+      "notka-app",
+      "aire",
+      "l3ap",
+      "andromeda"
+    ],
     "overrides": {},
-    "empty": "",
-    "fork": ""
+    "empty": "No description yet.",
+    "fork": "Fork"
   },
   "stats": {
     "title": "activity",
     "stars": "stars",
     "contributions": "contributions",
-    "repos": "public repo",
+    "repos": "repos",
     "followers": "followers",
-    "calendar": "last 21 days",
+    "calendar": "",
     "weekdays": "SMTWTFS",
-    "languages": "languages across my repos",
+    "languages": "languages",
     "showLanguages": true
   },
   "streak": {
-    "title": "streak",
-    "current": "streak",
-    "longest": "longest this year",
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
     "days": "days"
   },
   "socials": {
     "items": [
       {
         "icon": "brand:telegram",
-        "url": "https://t.me/"
+        "url": "https://t.me/deytt_u"
       },
       {
-        "icon": "brand:discord",
-        "url": "https://discord.com/"
+        "icon": "brand:googlechrome",
+        "url": "https://deytt.space"
       },
       {
         "icon": "brand:x",
@@ -146,13 +148,13 @@
       {
         "icon": "language",
         "label": "site",
-        "url": "https://deytt.space/",
+        "url": "https://deytt.space",
         "style": "filled"
       },
       {
         "icon": "brand:telegram",
         "label": "deytt./beta",
-        "url": "https://t.me/deyttbot",
+        "url": "https://",
         "style": "tonal"
       },
       {
