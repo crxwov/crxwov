@@ -1,37 +1,37 @@
 {
- "key": "849cc48b",
+ "key": "59a567cf",
  "stars": 4,
- "contributions": 2586,
- "repos": 9,
+ "contributions": 2594,
+ "repos": 10,
  "followers": 1,
  "languages": [
   [
+   "Python",
+   3953198
+  ],
+  [
    "C#",
    2050754
+  ],
+  [
+   "JavaScript",
+   1859935
   ],
   [
    "Kotlin",
    1789552
   ],
   [
+   "HTML",
+   1041354
+  ],
+  [
+   "CSS",
+   988167
+  ],
+  [
    "TypeScript",
    975975
-  ],
-  [
-   "JavaScript",
-   539641
-  ],
-  [
-   "HTML",
-   533239
-  ],
-  [
-   "Python",
-   315690
-  ],
-  [
-   "Rust",
-   262978
   ]
  ],
  "days": [
@@ -136,7 +136,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 8,
     "day": 25,
     "today": true
    },
@@ -144,8 +144,8 @@
   ]
  ],
  "streak": {
-  "current": 83,
-  "longest": 83
+  "current": 84,
+  "longest": 84
  },
  "pins": [
   {
@@ -167,6 +167,24 @@
     "tuic",
     "tuic-v5"
    ]
+  },
+  {
+   "name": "deytt.core",
+   "url": "https://github.com/crxwov/deytt.core",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "l3ap",
+   "url": "https://github.com/crxwov/l3ap",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
   },
   {
    "name": "aire",
@@ -198,12 +216,12 @@
    "topics": []
   },
   {
-   "name": "l3ap",
-   "url": "https://github.com/crxwov/l3ap",
+   "name": "andromeda",
+   "url": "https://github.com/crxwov/andromeda",
    "text": "",
    "fork": false,
-   "stars": 1,
-   "language": "Python",
+   "stars": 0,
+   "language": "TypeScript",
    "topics": []
   }
  ],
@@ -265,6 +283,15 @@
     "tuic",
     "tuic-v5"
    ]
+  },
+  {
+   "name": "deytt.core",
+   "url": "https://github.com/crxwov/deytt.core",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
   },
   {
    "name": "andromeda",
