@@ -7,21 +7,20 @@
   "motion": true,
   "iconFill": true,
   "order": [
+    "hero",
     "projects",
-    "stack",
     "stats",
     "wave",
     "buttons",
+    "stack",
     "streak",
-    "hero",
     "socials",
     "about"
   ],
   "hidden": [
-    "hero",
-    "about",
     "socials",
     "streak",
+    "about",
     "stack"
   ],
   "hero": {
@@ -30,16 +29,7 @@
     "subtitle": "deytt.space",
     "typing": false,
     "avatarShape": "cookie12",
-    "chips": [
-      {
-        "icon": "location_on",
-        "label": "Earth"
-      },
-      {
-        "icon": "code",
-        "label": "TypeScript · Python"
-      }
-    ]
+    "chips": []
   },
   "about": {
     "title": "About me",
@@ -103,7 +93,21 @@
       "l3ap",
       "andromeda"
     ],
-    "overrides": {},
+    "overrides": {
+      "deytt.core": {
+        "icon": "language"
+      },
+      "notka-app": {
+        "icon": "headphones",
+        "shape": "flower"
+      },
+      "aire": {
+        "shape": "cookie12"
+      },
+      "l3ap": {
+        "icon": "widgets"
+      }
+    },
     "empty": "No description yet.",
     "fork": "Fork"
   },
