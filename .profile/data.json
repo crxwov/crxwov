@@ -1,9 +1,9 @@
 {
- "key": "3c2141a8",
- "stars": 5,
- "contributions": 2746,
+ "key": "be7aa0fb",
+ "stars": 7,
+ "contributions": 2753,
  "repos": 10,
- "followers": 1,
+ "followers": 2,
  "languages": [
   [
    "Python",
@@ -141,7 +141,7 @@
     "today": false
    },
    {
-    "c": 23,
+    "c": 30,
     "day": 26,
     "today": true
    }
@@ -157,7 +157,7 @@
    "url": "https://github.com/crxwov/deytt.connect",
    "text": "deytt./connect — приложение для выбора маршрута и подключения на Android и Windows.",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": "C#",
    "topics": [
     "android",
@@ -177,7 +177,7 @@
    "url": "https://github.com/crxwov/deytt.core",
    "text": "",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": "Python",
    "topics": []
   },
@@ -235,9 +235,29 @@
    "url": "https://github.com/crxwov/deytt.core",
    "text": "",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": "Python",
    "topics": []
+  },
+  {
+   "name": "deytt.connect",
+   "url": "https://github.com/crxwov/deytt.connect",
+   "text": "deytt./connect — приложение для выбора маршрута и подключения на Android и Windows.",
+   "fork": false,
+   "stars": 2,
+   "language": "C#",
+   "topics": [
+    "android",
+    "hysteria2",
+    "trojan",
+    "vless",
+    "windows",
+    "amnezia-wg",
+    "anytls",
+    "openflux",
+    "tuic",
+    "tuic-v5"
+   ]
   },
   {
    "name": "aire",
@@ -276,26 +296,6 @@
    "stars": 1,
    "language": "Java",
    "topics": []
-  },
-  {
-   "name": "deytt.connect",
-   "url": "https://github.com/crxwov/deytt.connect",
-   "text": "deytt./connect — приложение для выбора маршрута и подключения на Android и Windows.",
-   "fork": false,
-   "stars": 1,
-   "language": "C#",
-   "topics": [
-    "android",
-    "hysteria2",
-    "trojan",
-    "vless",
-    "windows",
-    "amnezia-wg",
-    "anytls",
-    "openflux",
-    "tuic",
-    "tuic-v5"
-   ]
   },
   {
    "name": "andromeda",
