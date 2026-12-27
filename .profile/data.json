@@ -1,37 +1,37 @@
 {
- "key": "1a6cc512",
- "stars": 7,
- "contributions": 2760,
+ "key": "715196b",
+ "stars": 8,
+ "contributions": 2767,
  "repos": 10,
  "followers": 2,
  "languages": [
   [
    "Python",
-   3992847
+   4009173
   ],
   [
    "C#",
-   2054669
-  ],
-  [
-   "JavaScript",
-   1874097
+   2070469
   ],
   [
    "Kotlin",
-   1790886
+   1830270
+  ],
+  [
+   "JavaScript",
+   1693599
+  ],
+  [
+   "HTML",
+   1043531
   ],
   [
    "TypeScript",
    1041685
   ],
   [
-   "HTML",
-   1041222
-  ],
-  [
    "CSS",
-   1019435
+   534942
   ]
  ],
  "days": [
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 7,
+    "c": 14,
     "day": 27,
     "today": true
    },
@@ -222,7 +222,7 @@
    "url": "https://github.com/crxwov/andromeda",
    "text": "",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": "TypeScript",
    "topics": []
   }
@@ -289,6 +289,15 @@
    ]
   },
   {
+   "name": "andromeda",
+   "url": "https://github.com/crxwov/andromeda",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
    "name": "l3ap",
    "url": "https://github.com/crxwov/l3ap",
    "text": "транспортно-независимое сетевое ядро на c++17",
@@ -315,15 +324,6 @@
    "fork": false,
    "stars": 1,
    "language": "Java",
-   "topics": []
-  },
-  {
-   "name": "andromeda",
-   "url": "https://github.com/crxwov/andromeda",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "TypeScript",
    "topics": []
   },
   {
