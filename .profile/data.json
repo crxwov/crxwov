@@ -1,5 +1,5 @@
 {
- "key": "ab14fddf",
+ "key": "bb225d84",
  "stars": 8,
  "contributions": 2889,
  "repos": 11,
@@ -15,15 +15,15 @@
   ],
   [
    "C#",
-   2116553
-  ],
-  [
-   "JavaScript",
-   2087241
+   2212775
   ],
   [
    "Kotlin",
-   1965947
+   2177198
+  ],
+  [
+   "JavaScript",
+   2144639
   ],
   [
    "HTML",
@@ -31,7 +31,7 @@
   ],
   [
    "CSS",
-   674123
+   777177
   ]
  ],
  "days": [
@@ -151,10 +151,10 @@
   {
    "name": "deytt.connect",
    "url": "https://github.com/crxwov/deytt.connect",
-   "text": "deytt (deytt./connect) — открытый vpn-клиент для android и windows от deytt.space: vless, hysteria 2, trojan, tuic, amneziawg и split-tunneling.",
+   "text": "deytt./connect — открытый vpn-клиент для android и windows: vless, hysteria 2, trojan, tuic, anytls, amneziawg, l3ap/2 и split-tunneling.",
    "fork": false,
    "stars": 2,
-   "language": "C#",
+   "language": "Kotlin",
    "topics": [
     "android",
     "hysteria2",
@@ -171,7 +171,7 @@
   {
    "name": "deytt.core",
    "url": "https://github.com/crxwov/deytt.core",
-   "text": "deytt (deytt./core) — серверная часть, telegram-бот и инфраструктура vpn-сервиса deytt./vpn (deytt.space): vless reality, hysteria 2, trojan, amneziawg.",
+   "text": "deytt./core — серверная часть, telegram-бот и инфраструктура deytt./vpn: vless reality, hysteria 2, trojan, tuic, anytls, amneziawg и l3ap/2.",
    "fork": false,
    "stars": 2,
    "language": "Python",
@@ -191,13 +191,12 @@
   {
    "name": "l3ap",
    "url": "https://github.com/crxwov/l3ap",
-   "text": "транспортно-независимое сетевое ядро на c++17",
+   "text": "многоуровневый anti-dpi транспорт (http/3, http/2, utls, split) на go и c++17 с decoy-прокси",
    "fork": false,
    "stars": 1,
    "language": "Go",
    "topics": [
     "anti-censorship",
-    "cmake",
     "cpp",
     "cryptography",
     "dpi",
@@ -205,7 +204,8 @@
     "http3",
     "low-level",
     "network-protocol",
-    "network-resilience"
+    "network-resilience",
+    "networking"
    ]
   },
   {
@@ -251,7 +251,7 @@
   {
    "name": "deytt.core",
    "url": "https://github.com/crxwov/deytt.core",
-   "text": "deytt (deytt./core) — серверная часть, telegram-бот и инфраструктура vpn-сервиса deytt./vpn (deytt.space): vless reality, hysteria 2, trojan, amneziawg.",
+   "text": "deytt./core — серверная часть, telegram-бот и инфраструктура deytt./vpn: vless reality, hysteria 2, trojan, tuic, anytls, amneziawg и l3ap/2.",
    "fork": false,
    "stars": 2,
    "language": "Python",
@@ -271,10 +271,10 @@
   {
    "name": "deytt.connect",
    "url": "https://github.com/crxwov/deytt.connect",
-   "text": "deytt (deytt./connect) — открытый vpn-клиент для android и windows от deytt.space: vless, hysteria 2, trojan, tuic, amneziawg и split-tunneling.",
+   "text": "deytt./connect — открытый vpn-клиент для android и windows: vless, hysteria 2, trojan, tuic, anytls, amneziawg, l3ap/2 и split-tunneling.",
    "fork": false,
    "stars": 2,
-   "language": "C#",
+   "language": "Kotlin",
    "topics": [
     "android",
     "hysteria2",
@@ -320,13 +320,12 @@
   {
    "name": "l3ap",
    "url": "https://github.com/crxwov/l3ap",
-   "text": "транспортно-независимое сетевое ядро на c++17",
+   "text": "многоуровневый anti-dpi транспорт (http/3, http/2, utls, split) на go и c++17 с decoy-прокси",
    "fork": false,
    "stars": 1,
    "language": "Go",
    "topics": [
     "anti-censorship",
-    "cmake",
     "cpp",
     "cryptography",
     "dpi",
@@ -334,7 +333,8 @@
     "http3",
     "low-level",
     "network-protocol",
-    "network-resilience"
+    "network-resilience",
+    "networking"
    ]
   },
   {
